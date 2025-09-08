@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #000000;
+}
+
+h1 {
+    font-size: 8em;
+    font-weight: 900;
+    text-align: center;
+    text-transform: uppercase;
+    /* NOVO GRADIENTE: Cor do fundo, cor brilhante, cor brilhante, cor do fundo */
+    background: linear-gradient(90deg, #942323 0%, #20946d 50%, #1a1a1a 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-repeat: no-repeat;
+    background-size: 80%; /* Ajuste o tamanho para controlar o comprimento da "onda" de brilho */
+    animation: animateText 3s linear infinite;
+}
+
+@keyframes animateText {
+    0% {
+        background-position: -500%;
+    }
+    100% {
+        background-position: 500%;
+    }
+}
